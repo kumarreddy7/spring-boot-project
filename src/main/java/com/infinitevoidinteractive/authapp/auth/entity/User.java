@@ -1,0 +1,34 @@
+package com.infinitevoidinteractive.authapp.auth.entity;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+@Entity
+@Table(name = "users")
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class User {
+
+    // User user = new User();
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String name;
+
+    private Integer age;
+
+    private String gender;
+
+    private String email;
+
+    private String phoneNumber;
+
+    private String password;
+
+    private String profileImage;
+}
